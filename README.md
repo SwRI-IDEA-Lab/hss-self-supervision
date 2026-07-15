@@ -7,9 +7,9 @@ Hands-on labs for the Heliophysics Summer School.
 | [Self-Supervision](labs/self_similarity/) | Train SimSiam on unlabelled SDO/AIA tiles, then cluster the embeddings to see what it learned |
 | [Lab 2](labs/lab2_template/) | *Placeholder — to be filled in* |
 
-Plus [`hss_labs/surya/`](hss_labs/surya/), shared infrastructure for streaming
+Plus [`hss_common/surya/`](hss_common/surya/), shared infrastructure for streaming
 SDO data out of the public Surya archive — start with
-[`notebooks/surya_quickstart.ipynb`](notebooks/surya_quickstart.ipynb).
+[`notebooks/surya_data_quickstart.ipynb`](notebooks/surya_data_quickstart.ipynb).
 
 ## Setup
 
@@ -51,12 +51,12 @@ Each lab's modules sit next to its notebooks, and Jupyter automatically puts the
 notebook's own directory on `sys.path` — so `from dataset import SDOTilesDataset`
 just works, with no install step.
 
-Shared code under `hss_labs/` needs one bootstrap cell, which the notebooks that
+Shared code under `hss_common/` needs one bootstrap cell, which the notebooks that
 use it already carry:
 
 ```python
 import sys, pathlib
-_root = next(p for p in pathlib.Path.cwd().parents if (p / "hss_labs").is_dir())
+_root = next(p for p in pathlib.Path.cwd().parents if (p / "hss_common").is_dir())
 sys.path.insert(0, str(_root))
 ```
 
@@ -80,26 +80,26 @@ fetched once rather than once per student.
 
 ```
 .
-├── environment.yml            # conda env `hss`, covers all labs
-├── requirements.txt           # core deps (CPU-friendly)
-├── requirements-gpu.txt       # RAPIDS extras, self-supervision lab only
+├── environment.yml                 # conda env `hss`, covers all labs
+├── requirements.txt                # core deps (CPU-friendly)
+├── requirements-gpu.txt            # RAPIDS extras, self-supervision lab only
 │
-├── hss_labs/                  # shared code, importable from any lab
-│   └── surya/                 # Surya S3 access: index, download+cache, Dataset
+├── hss_common/                     # shared code, importable from any lab
+│   └── surya/                      # Surya S3 access: index, download+cache, Dataset
 │
 ├── notebooks/
-│   └── surya_quickstart.ipynb # pull a Surya timestep and plot all 13 channels
+│   └── surya_data_quickstart.ipynb # pull a Surya timestep and plot all 13 channels
 │
 └── labs/
-    ├── self_similarity/       # lab 1: notebooks + its own modules
-    └── lab2_template/         # lab 2: placeholder
+    ├── self_similarity/            # lab 1: notebooks + its own modules
+    └── lab2_template/              # lab 2: placeholder
 ```
 
 ## Adding a lab
 
 Copy `labs/lab2_template/` to `labs/<your_lab>/`, then fill in the README and the
 notebook stubs. Keep a lab's modules beside its notebooks; anything two labs would
-both use belongs in `hss_labs/` instead.
+both use belongs in `hss_common/` instead.
 
 ## License
 

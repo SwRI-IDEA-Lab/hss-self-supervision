@@ -1,6 +1,6 @@
 """Stream and cache timesteps from the public Surya S3 archive.
 
-    from hss_labs.surya import SuryaDataset, load_index, match_dates
+    from hss_common.surya import SuryaDataset, load_index, match_dates
 
     ds = SuryaDataset(dates=["2014-11-09 08:00"], channels=["aia171", "hmi_m"])
     item = ds[0]                 # item["ts"] -> (2, 4096, 4096) float32, raw units

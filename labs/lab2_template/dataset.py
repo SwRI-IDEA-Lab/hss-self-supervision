@@ -6,7 +6,7 @@
     Notebooks in this directory import from here directly (`from dataset import
     Lab2Dataset`) because Jupyter puts the notebook's own folder on sys.path.
     To pull SDO data from the Surya archive instead of writing a loader from
-    scratch, see hss_labs/surya and notebooks/surya_quickstart.ipynb.
+    scratch, see hss_common/surya and notebooks/surya_data_quickstart.ipynb.
 '''
 
 import numpy as np

@@ -29,11 +29,11 @@ lab additionally needs:
 TODO: where the data lives and how students get it.
 
 If this lab uses SDO data from the Surya archive, the shared loader is already
-built — see [`notebooks/surya_quickstart.ipynb`](../../notebooks/surya_quickstart.ipynb)
+built — see [`notebooks/surya_data_quickstart.ipynb`](../../notebooks/surya_data_quickstart.ipynb)
 and import it with:
 
 ```python
-from hss_labs.surya import SuryaDataset
+from hss_common.surya import SuryaDataset
 ```
 
 Note that each Surya timestep is a ~592 MB download, so plan the lab around a
@@ -51,4 +51,4 @@ lab2_template/
 
 Modules in this folder import each other directly (`from dataset import
 Lab2Dataset`) — Jupyter puts the notebook's own directory on `sys.path`. Shared
-code under `hss_labs/` needs the bootstrap cell at the top of each notebook.
+code under `hss_common/` needs the bootstrap cell at the top of each notebook.

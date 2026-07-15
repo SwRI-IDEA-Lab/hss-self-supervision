@@ -13,7 +13,7 @@ torch
 torchvision
 torchaudio
 
-# --- surya S3 data access (hss_labs/surya) ---
+# --- surya S3 data access (hss_common/surya) ---
 boto3
 xarray
 h5netcdf
