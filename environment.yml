@@ -1,0 +1,12 @@
+# Base environment for all labs; installs without a GPU.
+# For the self-supervision lab's RAPIDS clustering cells, additionally run:
+#   pip install -r requirements-gpu.txt
+name: hss
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - ipykernel
+  - pip
+  - pip:
+    - -r requirements.txt
