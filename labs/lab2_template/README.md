@@ -19,9 +19,6 @@ Run them in order, from *inside this directory*:
 See the [repo README](../../README.md) for the one-time environment setup. This
 lab additionally needs:
 
-- TODO: any extra dependencies (add them to the root `requirements.txt`)
-- TODO: GPU required, or does it run on CPU?
-
 ## Data
 
 TODO: where the data lives and how students get it.
