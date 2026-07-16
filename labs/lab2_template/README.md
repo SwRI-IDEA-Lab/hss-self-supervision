@@ -37,6 +37,7 @@ small, fixed set of dates and point students at a shared `$SURYA_CACHE_DIR`.
 ## Layout
 
 ### Some Stuff
+### More Stuff
 
 ```
 lab2_template/
