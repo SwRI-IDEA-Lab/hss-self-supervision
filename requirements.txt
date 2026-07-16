@@ -1,26 +1,28 @@
+# Core dependencies for all labs. Installs on CPU-only machines and Macs.
+# The self-supervision lab's clustering cells additionally want RAPIDS --
+# see requirements-gpu.txt.
+
+# --- shared ---
+numpy
+pandas
+matplotlib
+seaborn
+sunpy
 einops
+torch
+torchvision
+torchaudio
+
+# --- surya S3 data access (hss_common/surya) ---
+boto3
+xarray
+h5netcdf
+hdf5plugin
+
+# --- self-supervision lab ---
 lightning
 lightly
-sunpy
-pandas
 opencv-python-headless
 scikit-learn
 umap-learn
-seaborn
-torch 
-torchvision 
-torchaudio
 wandb
-pyarrow==19.0.*
---extra-index-url=https://pypi.nvidia.com     
-cudf-cu12==25.8.*
-dask-cudf-cu12==25.8.*
-cuml-cu12==25.8.*
-cugraph-cu12==25.8.*
-nx-cugraph-cu12==25.8.*
-cuxfilter-cu12==25.8.*
-cucim-cu12==25.8.*
-pylibraft-cu12==25.8.*
-raft-dask-cu12==25.8.*
-cuvs-cu12==25.8.*
-nx-cugraph-cu12==25.8.*

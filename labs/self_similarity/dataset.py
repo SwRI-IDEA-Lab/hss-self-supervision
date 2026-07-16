@@ -6,8 +6,8 @@
 import glob
 from torch.utils.data import Dataset
 import numpy as np
-from data.augmentation import Augmentations
-from data.image_utils import read_image
+from augmentation import Augmentations
+from image_utils import read_image
 
 class SDOTilesDataset(Dataset):
     '''

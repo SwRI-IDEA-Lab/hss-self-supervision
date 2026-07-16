@@ -10,8 +10,8 @@ from lightly.models.modules.heads import SimSiamPredictionHead, SimSiamProjectio
 
 from pytorch_lightning.loggers import WandbLogger
 
-from data.dataset import SDOTilesDataset
-from data.augmentation_list import AugmentationList
+from dataset import SDOTilesDataset
+from augmentation_list import AugmentationList
 
 import os
 

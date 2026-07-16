@@ -1,9 +1,0 @@
-name: hss
-channels:
-  - conda-forge
-dependencies:
-  - python=3.12
-  - ipykernel
-  - pip
-  - pip:
-    - -r requirements.txt

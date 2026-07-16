@@ -2,7 +2,7 @@
 Created by Hits-SDO team
 '''
 
-from data.augmentation import Augmentations
+from augmentation import Augmentations
 import random
 import json
 from collections import Counter

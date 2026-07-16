@@ -206,11 +206,24 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 
+# Loose image/JSON files are almost always staged data or run artifacts, so they
+# stay ignored by default. Notebook figures ride inside the .ipynb itself and are
+# unaffected. Escape hatches below, so a lab can still commit documentation
+# assets -- add your own rather than dropping the blanket rules.
 *.json
-
-# Images
 *.png
 *.jpg
+!docs/**
+!labs/*/figures/**
+
+# Surya S3 cache -- each cached timestep is ~592 MB, never commit these
+*.nc
+surya_cache/
+*_cache/
+
+# Training artifacts
 lightning_logs/
+runs/
+sim_siam_*/
 *.ckpt
 wandb/
