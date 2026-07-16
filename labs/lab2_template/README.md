@@ -13,8 +13,6 @@ Run them in order, from *inside this directory*:
 
 | Notebook | What it does |
 |---|---|
-| `01_training.ipynb` | TODO |
-| `02_exploration.ipynb` | TODO |
 
 ## Setup
 
